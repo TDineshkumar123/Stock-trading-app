@@ -1,0 +1,348 @@
+/* ================== GLOBAL ================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans",
+    "Helvetica Neue", sans-serif;
+  background: #fff;
+  color: #333;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+
+/* ================== ROOT ================== */
+#root {
+  width: 100%;
+  height: 100vh;
+}
+
+/* ================== DASHBOARD LAYOUT ================== */
+.dashboard-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================== TOP BAR ================== */
+.topbar-container {
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Indices */
+.indices-container {
+  width: 32%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-right: 1px solid #e5e5e5;
+}
+
+.nifty,
+.sensex {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.index {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #666;
+}
+
+.index-points {
+  font-size: 0.75rem;
+  color: #df4949;
+}
+
+.percent {
+  font-size: 0.7rem;
+  color: #999;
+}
+
+/* ================== MENU ================== */
+.menu-container {
+  width: 68%;
+  height: 100%;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.menus ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menus li {
+  display: inline-block;
+  margin-right: 25px;
+}
+
+.menu {
+  font-size: 0.8rem;
+  color: #555;
+}
+
+.menu.selected {
+  color: #f56834;
+}
+
+/* Profile */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #fce5fc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: #c07ac0;
+}
+
+/* ================== MAIN CONTENT ================== */
+.main-content {
+  flex: 1;
+  display: flex;
+  height: 90vh;
+}
+
+/* ================== WATCHLIST ================== */
+.watchlist-container {
+  width: 32%;
+  height: 100%;
+  border-right: 1px solid #e5e5e5;
+  overflow-y: auto;
+}
+
+.search {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-bottom: 1px solid #ddd;
+  font-size: 0.85rem;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list li {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+}
+
+.up {
+  color: #67c988;
+}
+
+.down {
+  color: #df4949;
+}
+
+/* ================== CONTENT (SUMMARY / HOLDINGS) ================== */
+.content {
+  width: 68%;
+  height: 100%;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* ================== SUMMARY ================== */
+.username h6 {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.divider {
+  height: 1px;
+  background: #ddd;
+  margin: 20px 0;
+}
+
+/* Cards */
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.col {
+  width: 32%;
+}
+
+.col h5 {
+  font-size: 1.6rem;
+  margin: 0;
+}
+
+.col p {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+/* ================== TABLES ================== */
+.order-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.order-table th,
+.order-table td {
+  padding: 10px;
+  font-size: 0.8rem;
+  border-bottom: 1px solid #eee;
+  text-align: right;
+}
+
+.order-table th:first-child,
+.order-table td:first-child {
+  text-align: left;
+}
+
+.profit {
+  color: #48c237;
+}
+
+.loss {
+  color: #fa764e;
+}
+
+/* ================== BUTTONS ================== */
+.btn {
+  padding: 8px 16px;
+  border-radius: 2px;
+  font-size: 0.8rem;
+  text-decoration: none;
+  color: #fff;
+}
+
+.btn-green {
+  background: #4caf50;
+}
+
+.btn-blue {
+  background: #4184f3;
+}
+
+/* ================== SCROLL ================== */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+}
+/* ===== DASHBOARD BODY ===== */
+.dashboard-body {
+  width: 100%;
+  height: calc(100vh - 10vh);
+  display: flex;
+}
+
+/* ===== WATCHLIST ===== */
+.watchlist-container {
+  width: 32%;
+  height: 100%;
+  border-right: 1px solid #e5e5e5;
+  background: #fff;
+}
+
+/* ===== MAIN CONTENT ===== */
+.content {
+  width: 68%;
+  height: 100%;
+  padding: 32px;
+  background: #fff;
+}
+
+/* ===== SUMMARY HEADER ===== */
+.username h6 {
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+
+/* ===== METRIC ROW ===== */
+.data {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+}
+
+.data h3 {
+  font-size: 2.4rem;
+  font-weight: 300;
+}
+
+/* ===== DIVIDERS ===== */
+.section hr {
+  margin: 24px 0;
+}
+
+/* ===== WATCHLIST ITEMS ===== */
+.list li {
+  padding: 14px;
+  font-size: 0.85rem;
+}
+
+.item-info span:first-child {
+  font-weight: 500;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+body {
+  margin: 0;
+  background-color: #f6f6f6; /* Zerodha light grey */
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+.tv-lightweight-charts,
+iframe {
+  background-color: #f6f6f6 !important;
+}
+:root {
+  --blue: #387ed1;
+  --red: #df514c;
+  --text: #444;
+  --muted: #999;
+  --border: #e6e6e6;
+  --bg: #fafafa;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
